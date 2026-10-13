@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Sora:wght@600;700;800&display=swap');
+
+:root {
+  color-scheme: dark;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #0b0e13;
+  color: #e8eaf0;
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 {
+  font-family: 'Sora', 'Inter', system-ui, sans-serif;
+}
+
+/* Focus visibility — accessibility is a feature */
+:focus-visible {
+  outline: 2px solid #eebc4d;
+  outline-offset: 2px;
+}
+
+/* Thin scrollbars for situation list */
+::-webkit-scrollbar { height: 8px; width: 8px; }
+::-webkit-scrollbar-thumb { background: #28303f; border-radius: 8px; }
+
+/* Tachyons supplements: gold + felt helpers (Uno owns layout, Tachyons owns rhythm) */
+.gold { color: #eebc4d; }
+.bg-gold { background-color: #eebc4d; }
+.moon-gray { color: #adb5c4 !important; }
+.light-silver { color: #d7dbe3 !important; }
+.light-green { color: #9ee6b8 !important; }
+.washed-red { color: #ffa3a3 !important; }
+.bg-ink { background: #12161d; }
+
+/* Card sizing helpers (PlayingCard uses Uno w-/h- but needs exact heights) */
+.h-17 { height: 4.25rem; }
+.h-22 { height: 5.5rem; }
+.w-9 { width: 2.25rem; }
+.h-9 { height: 2.25rem; }
+.w-40 { width: 10rem; }
